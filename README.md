@@ -1,6 +1,7 @@
 # Supplier Scorecard Automation
 
-**Portfolio Project — N M Ziyaf**  
+**N M Ziyaf**  
+
 Supply Chain Business Analyst | CargoWise One Certified | Six Sigma Black Belt
 
 ---
